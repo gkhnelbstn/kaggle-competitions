@@ -3,7 +3,7 @@ asttokens==2.4.1
 astunparse==1.6.3
 bert==2.2.0
 bert-tensorflow==1.0.4
-bleach==6.1.0
+bleach==6.4.0
 certifi==2024.2.2
 charset-normalizer==3.3.2
 colorama==0.4.6
