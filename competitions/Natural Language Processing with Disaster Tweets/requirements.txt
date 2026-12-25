@@ -17,7 +17,7 @@ gast==0.5.4
 google-pasta==0.2.0
 grpcio==1.63.0
 h5py==3.11.0
-idna==3.7
+idna==3.15
 ipykernel==6.29.4
 ipython==8.24.0
 jedi==0.19.1
